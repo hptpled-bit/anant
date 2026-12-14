@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your cart | Anant Innovations</title>
+<meta name="description" content="Review your cart and place an order with Anant Innovations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="announce"><span>Free delivery over ₹999 · 7-day easy returns · Cash on delivery</span></div>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html"><span class="brand-mark">A</span><span class="brand-text">Anant<small>innovations</small></span></a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="shop.html?cat=watches">Watches</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="bar-actions">
+      <a class="icon-btn" href="shop.html" aria-label="Search">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </a>
+      <a class="cart-btn" href="cart.html">Cart <span class="cart-count" data-cart-count>0</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="shop-head">
+    <div class="wrap">
+      <span class="eyebrow">Checkout</span>
+      <h1>Your cart</h1>
+      <p class="lead">Check the items, add your address, then send the order on WhatsApp. We confirm every order before dispatch.</p>
+    </div>
+  </section>
+
+  <div class="wrap cart-layout">
+    <div id="cartBody">
+      <div id="cartItems"></div>
+      <a class="btn btn-outline btn-sm" href="shop.html" style="margin-top:1.4rem">← Continue shopping</a>
+    </div>
+    <aside id="cartSide">
+      <div class="summary" id="cartSummary"></div>
+      <form class="summary" id="orderForm" style="margin-top:16px">
+        <h3>Delivery details</h3>
+        <div class="field"><label for="cName">Full name</label><input id="cName" autocomplete="name" required></div>
+        <div class="form-grid">
+          <div class="field"><label for="cPhone">Phone</label><input id="cPhone" inputmode="numeric" autocomplete="tel" required></div>
+          <div class="field"><label for="cPin">PIN code</label><input id="cPin" inputmode="numeric" autocomplete="postal-code" required></div>
+        </div>
+        <div class="field"><label for="cAddr">Full address</label><textarea id="cAddr" rows="3" autocomplete="street-address" required></textarea></div>
+        <button class="btn btn-accent" type="submit" style="width:100%;justify-content:center">Place order on WhatsApp</button>
+        <p class="note">Your order opens in WhatsApp with the item list and total. Payment is by UPI or cash on delivery.</p>
+      </form>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html"><span class="brand-mark">A</span><span class="brand-text">Anant<small>innovations</small></span></a>
+        <p>Curated watches, audio, attar and home essentials. Chosen for quality, priced for everyday use.</p>
+      </div>
+      <div>
+        <h5>Shop</h5>
+        <a href="shop.html?cat=watches">Watches</a>
+        <a href="shop.html?cat=audio">Audio</a>
+        <a href="shop.html?cat=fragrance">Attar &amp; perfume</a>
+        <a href="shop.html?cat=home">Puja &amp; home</a>
+        <a href="shop.html?cat=care">Herbal care</a>
+        <a href="shop.html?cat=drinks">Drinks</a>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <a href="about.html">About us</a>
+        <a href="shop.html">All products</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Your cart</a>
+      </div>
+      <div>
+        <h5>Help</h5>
+        <a href="tel:8279385885">Call 8279385885</a>
+        <a href="mailto:samarthmotors17@gmail.com">samarthmotors17@gmail.com</a>
+        <a href="https://wa.me/918279385885">WhatsApp us</a>
+        <a href="contact.html">Delivery &amp; returns</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> Anant Innovations. All rights reserved. A subsidiary of Jitendra Dhingra HUF.</span>
+      <div class="pay"><span>UPI</span><span>VISA</span><span>MASTERCARD</span><span>COD</span></div>
+    </div>
+  </div>
+</footer>
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
